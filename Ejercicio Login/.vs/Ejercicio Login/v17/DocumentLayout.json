@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12AB487F-3A61-4417-A1F1-2ECCC75131B3}|Modelo\\Modelo.csproj|C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\modelo\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12AB487F-3A61-4417-A1F1-2ECCC75131B3}|Modelo\\Modelo.csproj|solutionrelative:modelo\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\vistas\\frnlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\frnlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|c:\\users\\estudiante\\onedrive - instituto t\u00E9cnico ricaldone\\login\\ejercicio login\\vistas\\frmprincipalregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\frmprincipalregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\vistas\\frmregistrarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\frmregistrarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\vistas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\vistas\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\vistas\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\vistas\\frmprincipalregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\frmprincipalregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\vistas\\frnlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\frnlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\vistas\\frmregistrarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{631E7757-4432-4F04-B26E-BE291D995AAE}|Vistas\\Vistas.csproj|solutionrelative:vistas\\frmregistrarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12AB487F-3A61-4417-A1F1-2ECCC75131B3}|Modelo\\Modelo.csproj|C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\modelo\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12AB487F-3A61-4417-A1F1-2ECCC75131B3}|Modelo\\Modelo.csproj|solutionrelative:modelo\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\packages.config",
+              "RelativeDocumentMoniker": "Vistas\\packages.config",
+              "ToolTip": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\packages.config",
+              "RelativeToolTip": "Vistas\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-29T16:54:07.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dashboard.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Vistas\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\Dashboard.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\Dashboard.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T15:32:26.116Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\Program.cs",
+              "RelativeDocumentMoniker": "Vistas\\Program.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\Program.cs",
+              "RelativeToolTip": "Vistas\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T15:24:27.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmRegistrarUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\frmRegistrarUsuario.cs",
+              "RelativeDocumentMoniker": "Vistas\\frmRegistrarUsuario.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\frmRegistrarUsuario.cs",
+              "RelativeToolTip": "Vistas\\frmRegistrarUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T02:40:00.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmPrincipalRegistro.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\frmPrincipalRegistro.cs",
+              "RelativeDocumentMoniker": "Vistas\\frmPrincipalRegistro.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\frmPrincipalRegistro.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\frmPrincipalRegistro.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T01:41:14.562Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frnLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\frnLogin.cs",
+              "RelativeDocumentMoniker": "Vistas\\frnLogin.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\frnLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\frnLogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T04:18:57.062Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConexionDB.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Modelo\\ConexionDB.cs",
+              "RelativeDocumentMoniker": "Modelo\\ConexionDB.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Modelo\\ConexionDB.cs",
+              "RelativeToolTip": "Modelo\\ConexionDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T04:00:30.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmPrincipalRegistro.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\frmPrincipalRegistro.cs",
+              "RelativeDocumentMoniker": "Vistas\\frmPrincipalRegistro.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\frmPrincipalRegistro.cs",
+              "RelativeToolTip": "Vistas\\frmPrincipalRegistro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T16:39:19.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frnLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\frnLogin.cs",
+              "RelativeDocumentMoniker": "Vistas\\frnLogin.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\frnLogin.cs",
+              "RelativeToolTip": "Vistas\\frnLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T16:54:10.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmRegistrarUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\frmRegistrarUsuario.cs",
+              "RelativeDocumentMoniker": "Vistas\\frmRegistrarUsuario.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Vistas\\frmRegistrarUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\frmRegistrarUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T01:24:05.664Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Modelo\\Usuario.cs",
+              "RelativeDocumentMoniker": "Modelo\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\OneDrive - INSTITUTO T\u00C9CNICO RICALDONE\\Login\\Ejercicio Login\\Modelo\\Usuario.cs",
+              "RelativeToolTip": "Modelo\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T04:02:32.377Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
